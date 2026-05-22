@@ -1,0 +1,36 @@
+# byte compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# build and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# local secrets
+.env
+.env.local
